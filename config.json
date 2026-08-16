@@ -1,0 +1,8 @@
+{
+  "http_addr": ":51914",
+  "rotation_interval": "4h",
+  "promote_interval": "1m",
+  "low_valley_threshold": 0.3,
+  "maintenance_duration": "2h",
+  "data_path": ""
+}
